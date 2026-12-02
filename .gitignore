@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+cars_train.csv
+cars_test.csv
+cars_report.html
